@@ -6,7 +6,6 @@ class Solution:
                 nums[l],nums[r]=nums[r],nums[l]
                 l+=1
                 r-=1
-            return nums
         n = len(nums)
         k = k%n
         reverse(n-k,n-1)

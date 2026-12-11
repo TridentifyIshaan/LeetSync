@@ -4,4 +4,4 @@ class Solution:
         sum = 0
         for i in range (n):
             sum += nums[i]
-        return (int(n*(n+1)/2) - sum)
+        return (int(n*(n+1)//2) - sum)
